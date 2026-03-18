@@ -9,6 +9,10 @@ This is a mood-based AI chatbot built with Streamlit and LangChain. It allows us
 - **Session Memory**: Conversation history is preserved during your chat session.
 - **Reset Chat**: Easily clear the conversation and start over.
 
+## Image
+
+<img width="1682" height="859" alt="Image" src="https://github.com/user-attachments/assets/f7acff46-49f5-40e9-ba10-aefbe4b0e86a" />
+
 ## 🛠️ Setup Instructions
 
 **1. Create and activate a Virtual Environment:**
